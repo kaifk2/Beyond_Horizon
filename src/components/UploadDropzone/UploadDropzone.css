@@ -1,0 +1,92 @@
+/* UploadDropzone.css */
+.dropzone-wrapper {
+  position: relative;
+}
+
+.dropzone {
+  border: 2px dashed var(--border);
+  border-radius: var(--border-radius-lg);
+  padding: 40px 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: var(--transition);
+  background: white;
+  position: relative;
+}
+
+.dropzone:hover,
+.dropzone.dragging {
+  border-color: var(--primary);
+  background: var(--primary-light);
+}
+
+.dropzone.dragging {
+  transform: scale(1.005);
+  box-shadow: 0 0 0 4px rgba(0, 57, 255, 0.1);
+}
+
+.dropzone-icon {
+  margin: 0 auto 16px;
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dropzone-icon svg {
+  color: var(--primary);
+  transition: transform 0.3s ease;
+}
+
+.dropzone:hover .dropzone-icon svg,
+.dropzone.dragging .dropzone-icon svg {
+  transform: translateY(-4px);
+}
+
+.dropzone-title {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.dropzone-or {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+.dropzone-browse-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 24px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  transition: var(--transition);
+  box-shadow: 0 2px 8px rgba(0, 57, 255, 0.3);
+}
+
+.dropzone-browse-btn:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(0, 57, 255, 0.4);
+}
+
+.dropzone-input {
+  display: none;
+}
+
+.dropzone-hint {
+  margin-top: 12px;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
